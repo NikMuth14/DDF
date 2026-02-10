@@ -1,0 +1,190 @@
+{
+  "study": {
+    "id": "e2f5b14f-025c-4b8a-a8fa-8f51f58c84a2",
+    "extensionAttributes": [],
+    "name": "Xanomeline (LY246708)",
+    "description": "Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer's Disease",
+    "label": "H2Q-MC-LZZT(c)",
+    "versions": [
+      {
+        "id": "a1eead21-56e7-4543-8e47-8c50a0624aaf",
+        "extensionAttributes": [],
+        "versionIdentifier": "1.0",
+        "rationale": "Initial protocol version",
+        "documentVersionIds": [],
+        "dateValues": [],
+        "amendments": [],
+        "businessTherapeuticAreas": [
+          {
+            "id": "dfc17e8f-5625-4984-b023-b904d38ee01d",
+            "extensionAttributes": [],
+            "code": "Neurology",
+            "codeSystem": "CDISC",
+            "codeSystemVersion": "1.0",
+            "decode": "Neurology - Alzheimer's Disease",
+            "instanceType": "Code"
+          }
+        ],
+        "studyIdentifiers": [
+          {
+            "id": "4259aa9c-366b-4658-a8cc-8b618c4290ae",
+            "extensionAttributes": [],
+            "studyIdentifier": "H2Q-MC-LZZT(c)",
+            "studyIdentifierScope": {
+              "id": "7369f728-ce17-44d7-ad9f-2fcbe85577a0",
+              "extensionAttributes": [],
+              "organizationType": {
+                "id": "7becd468-d4f4-4887-bf69-4f5d9175062e",
+                "extensionAttributes": [],
+                "code": "Sponsor",
+                "codeSystem": "CDISC",
+                "codeSystemVersion": "1.0",
+                "decode": "Sponsor",
+                "instanceType": "Code"
+              },
+              "instanceType": "StudyIdentifierScope"
+            },
+            "instanceType": "StudyIdentifier"
+          }
+        ],
+        "referenceIdentifiers": [],
+        "studyDesigns": [],
+        "titles": [
+          {
+            "id": "c399e77a-2395-439c-bdbb-89845eb7b7f4",
+            "extensionAttributes": [],
+            "text": "Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer's Disease",
+            "type": {
+              "id": "8cff5bab-7402-495d-bdea-2b840dffa61f",
+              "extensionAttributes": [],
+              "code": "Official Study Title",
+              "codeSystem": "CDISC",
+              "codeSystemVersion": "1.0",
+              "decode": "Official Study Title",
+              "instanceType": "Code"
+            },
+            "instanceType": "StudyTitle"
+          },
+          {
+            "id": "8bd48977-b02b-40cc-9d38-3aa3bdf37f66",
+            "extensionAttributes": [],
+            "text": "Xanomeline (LY246708)",
+            "type": {
+              "id": "d492bc63-597e-4e3f-9892-5ef8f23d8449",
+              "extensionAttributes": [],
+              "code": "Brief Title",
+              "codeSystem": "CDISC",
+              "codeSystemVersion": "1.0",
+              "decode": "Brief Title",
+              "instanceType": "Code"
+            },
+            "instanceType": "StudyTitle"
+          }
+        ],
+        "eligibilityCriterionItems": [],
+        "narrativeContentItems": [
+          {
+            "id": "6be07ad0-5cba-4859-abcc-0fc80ab04c6d",
+            "extensionAttributes": [],
+            "name": "Primary Objectives",
+            "label": null,
+            "description": null,
+            "sectionNumber": "2.1",
+            "sectionTitle": "Primary Objectives",
+            "text": "The primary objectives of this study are\n• To determine if there is a statistically significant relationship (overall\nType 1 error rate, α =.05) between the change in both ADAS-Cog (see\nAttachment LZZT.2) and CIBIC+ (see Attachment LZZT.3) scores, and\ndrug dose (0, 50 cm 2 [54 mg], and 75 cm 2 [81 mg]).\n• To document the safety profile of the xanomeline TTS.",
+            "instanceType": "NarrativeContentItem"
+          },
+          {
+            "id": "456fa3e5-b940-4d6d-9d21-c5c23618da7a",
+            "extensionAttributes": [],
+            "name": "Secondary Objectives",
+            "label": null,
+            "description": null,
+            "sectionNumber": "2.2",
+            "sectionTitle": "Secondary Objectives",
+            "text": "The secondary objectives of this study are\n• To assess the dose-dependent improvement in behavior. Improved scores\non the Revised Neuropsychiatric Inventory (NPI-X) will indicate\nimprovement in these areas (see Attachment LZZT.4).\n• To assess the dose-dependent improvements in activities of daily living.\nImproved scores on the Disability Assessment for Dementia (DAD) will\nindicate improvement in these areas (see Attachment LZZT.5).\n• To assess the dose-dependent improvements in an extended assessment of\ncognition that integrates attention/concentration tasks. The Alzheimer’s\nDisease Assessment Scale-14 item Cognitive Subscale, hereafter referred\nto as ADAS-Cog (14), will be used for this assessment (see Attachment\nLZZT.2).\n• To assess the treatment response as a function of Apo E genotype.\nXanomeline (LY246708) H2Q-MC-LZZT(c) Copyright © 2006 Eli Lilly and Company\nClinical Study Protocol Document Page 8",
+            "instanceType": "NarrativeContentItem"
+          },
+          {
+            "id": "67fa85b8-2aa2-4804-9650-a4c548bf0dbb",
+            "extensionAttributes": [],
+            "name": "Study Design",
+            "label": null,
+            "description": null,
+            "sectionNumber": "3.1",
+            "sectionTitle": "Study Design",
+            "text": "Patients with probable mild to moderate AD will be studied in a randomized, double-\nblind, parallel (3 arm), placebo-controlled trial of 26 weeks duration. The study will be\nconducted on an outpatient basis. Approximately 300 patients will be enrolled (see\nSchedule of Events for Protocol H2Q-MC-LZZT(c), Attachment LZZT.1).\nFollowing informed consent, patients will be screened at Visit 1. At screening, patients\nwill undergo complete neuropsychiatric assessment, psychometric testing, and general\nmedical assessment (including medical history, pre-existing conditions, physical\nexamination). In addition, vital signs, temperature, medication history,\nelectrocardiogram (ECG), chest x-ray, and safety laboratories will be obtained. During\nthe screening visit, patients will wear a placebo TTS to determine willingness and ability\nto comply with transdermal administration procedures. If patients have not had central\nnervous system (CNS) imaging in the previous 12 months, a computed tomography (CT)\nor magnetic resonance imaging (MRI) scan will be obtained. If patients are insulin\ndependent diabetics, a hemoglobin A will be obtained. Screening exams and\n1c\nprocedures may be performed after Visit 1; however, their results must be completed and\navailable prior to randomization. The screening process should occur within 2 weeks of\nrandomization (Visit 3 of the study).\nPatients who meet enrollment criteria from Visit 1 will proceed to Visit 2 at which time\nthey will undergo a 24-hour Ambulatory ECG. At Visit 3 the Ambulatory ECG will be\nremoved and patients will be randomized to 1 of 3 treatment arms. The treatment arms\nwill include a placebo arm, a low-dose xanomeline arm (50 cm 2 TTS Formulation E, 54\nmg xanomeline), and a high-dose xanomeline arm (75 cm 2 TTS Formulation E, 81 mg\nxanomeline). All patients receiving xanomeline will be started at 50 cm 2 TTS\nFormulation E. For the first 8 weeks of treatment, patients will be assessed at clinic visits\nevery 2 weeks and, thereafter, at clinic visits every 4 weeks. Patients who discontinue\nprior to Visit 12 (Week 24) will be brought back for full efficacy assessments at or near\nto 24 weeks, whenever possible.\nA Data Safety Monitoring Board (DSMB), chaired by an external cardiologist, will meet\nafter 75, 150, 225, and 300 patients have completed 1 month of treatment. The DSMB\nwill review cardiovascular findings to decide if discontinuation of the study or any\ntreatment arm is appropriate, if additional cardiovascular monitoring is required, if\nfurther cardiovascular monitoring is unnecessary, or if adjustment of dose within a\ntreatment arm (or arms) is appropriate (see Section 3.9.4).\nAt Visits 3, 8, 10, and 12, efficacy instruments (ADAS-Cog, CIBIC+, and DAD) will be\nadministered. NPI-X will be administered at 2-week intervals either at clinic visits or via\na telephone interview. Vital signs, temperature, and an assessment of adverse events will\nXanomeline (LY246708) H2Q-MC-LZZT(c) Copyright © 2006 Eli Lilly and Company\nClinical Study Protocol Document Page 9\nbe obtained at all clinic visits. An electrocardiogram (ECG), and chemistry/hematology\nsafety labs will be obtained at Visits 4, 5, 7, 8, 9, 10, 11, 12, and 13. Urinalysis will be\ndone at Visits 4, 9, and 12. Use of concomitant medications will be collected at Visits 3,\n4, 5, 7, 8, 9, 10, 11, 12, and 13. Plasma levels of xanomeline and metabolites will be\nobtained at Visits 3, 4, 5, 7, 9, and 11. At Visits 3, 4, 5, 7, 8, 9, 10, 11, and 12,\nmedications will be dispensed to the patients.\nVisits 1 through 13 should be scheduled relative to Visit 3 (Week 0 - randomization).\nVisits 4, 5, 7, 8, and 13 should occur within 3 days of their scheduled date. Visits 9, 10,\n11, and 12 should occur within 4 days of their scheduled date. At Visit 13 patients will\nbe given the option to enter the open-label extension phase (see Section 3.10.3. Study\nExtensions).\nVisit",
+            "instanceType": "NarrativeContentItem"
+          }
+        ],
+        "abbreviations": [],
+        "roles": [],
+        "organizations": [
+          {
+            "id": "d267f191-1029-4bdc-bd1e-5cbb63059c1a",
+            "extensionAttributes": [],
+            "name": "Eli Lilly and Company",
+            "label": null,
+            "organizationType": {
+              "id": "76b75593-660e-4d1c-ae07-b803ae018b39",
+              "extensionAttributes": [],
+              "code": "Sponsor",
+              "codeSystem": "CDISC",
+              "codeSystemVersion": "1.0",
+              "decode": "Sponsor",
+              "instanceType": "Code"
+            },
+            "organizationIdentifier": null,
+            "organizationIdentifierScheme": null,
+            "legalAddress": null,
+            "instanceType": "Organization"
+          }
+        ],
+        "studyInterventions": [
+          {
+            "id": "c5b4db07-7c1d-4a92-8346-7452310b6e6f",
+            "extensionAttributes": [],
+            "name": "Xanomeline TTS 50 cm²",
+            "label": null,
+            "description": "Xanomeline Transdermal Therapeutic System, 54 mg xanomeline",
+            "codes": [],
+            "instanceType": "StudyIntervention"
+          },
+          {
+            "id": "b345aa00-961b-43a4-83e1-4e4a0f13ce9f",
+            "extensionAttributes": [],
+            "name": "Xanomeline TTS 75 cm²",
+            "label": null,
+            "description": "Xanomeline Transdermal Therapeutic System, 81 mg xanomeline",
+            "codes": [],
+            "instanceType": "StudyIntervention"
+          },
+          {
+            "id": "8099ad61-f232-456b-9530-346b75f88207",
+            "extensionAttributes": [],
+            "name": "Placebo TTS",
+            "label": null,
+            "description": "Placebo Transdermal Therapeutic System",
+            "codes": [],
+            "instanceType": "StudyIntervention"
+          }
+        ],
+        "administrableProducts": [],
+        "objectives": [],
+        "activities": [],
+        "biomedicalConcepts": [],
+        "bcCategories": [],
+        "bcSurrogates": [],
+        "encounterTypes": [],
+        "estimands": [],
+        "conditions": [],
+        "instanceType": "StudyVersion"
+      }
+    ],
+    "documentedBy": [],
+    "instanceType": "Study"
+  },
+  "usdmVersion": "4.0.0",
+  "systemName": "PDF Converter",
+  "systemVersion": "1.0.0"
+}
